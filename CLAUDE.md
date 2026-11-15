@@ -20,7 +20,8 @@ The public plugin catalog `cenk`: `.claude-plugin/marketplace.json`, which lists
 
 ## Waiting
 
-- Nothing. cenk-jobs was added on 6 Nov 2026 (catalog 0.2.0), the day `cenksimsek1988/cenk-jobs` went public; its folder is `plugins/cenk-jobs`.
+- cenk-base (catalog 0.3.0, 15 Nov 2026): its entry installs only once `cenksimsek1988/cenk-base` exists and is public; push the catalog change after that.
+- cenk-jobs was added on 6 Nov 2026 (catalog 0.2.0), the day `cenksimsek1988/cenk-jobs` went public; its folder is `plugins/cenk-jobs`.
 
 ## Every change
 

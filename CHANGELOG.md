@@ -2,6 +2,19 @@
 
 All notable changes to the `cenk` catalog. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Every change gets an entry here and a new `version` in `.claude-plugin/marketplace.json`. Plugin versions are not kept here: each plugin has its own in its `plugin.json`.
 
+## [0.3.0] - 2026-11-15
+
+### Added
+
+- cenk-base, from `cenksimsek1988/cenk-base` (plugin at the top of the repository): the shared profile of the cenk
+  plugins, which cenk-jobs and cenk-overtime declare as their parent, so installing either from this catalog installs
+  it too.
+
+### Changed
+
+- cenk-jobs' description: since its 0.35.0 a new setup asks before each application and free-text answer; applying on
+  its own is a choice at setup.
+
 ## [0.2.1] - 2026-11-07
 
 ### Changed
