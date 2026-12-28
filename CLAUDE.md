@@ -13,6 +13,7 @@ The public plugin catalog `cenk`: `.claude-plugin/marketplace.json`, which lists
 
 - Plugin in a subfolder of its repository: `git-subdir`. Example: `{"source": "git-subdir", "url": "https://github.com/cenksimsek1988/cenk-overtime.git", "path": "cenk-overtime"}`.
 - Plugin at the top of its repository: `url`. Example: `{"source": "url", "url": "https://github.com/<owner>/<repo>.git"}`.
+- cenk-base has `"ref": "stable"`: its workflow moves that branch only when the checks of the public plugins built on it pass. Never point the entry at `main`.
 - Full `https://` URLs, not `owner/repo`: the short form clones over SSH when a key is found, and `/plugin` in a session does not fall back to HTTPS (Claude Code docs, plugins/host-marketplace).
 - No `version` in an entry: `plugin.json` wins, and `claude plugin validate` warns when both are set.
 - Give each entry `description`, `author`, `homepage`, `license`, `category` and `keywords`: before install, users see only the entry's own fields for a remote source.
@@ -20,7 +21,6 @@ The public plugin catalog `cenk`: `.claude-plugin/marketplace.json`, which lists
 
 ## Waiting
 
-- cenk-base (catalog 0.3.0, 15 Nov 2026): its entry installs only once `cenksimsek1988/cenk-base` exists and is public; push the catalog change after that.
 - cenk-jobs was added on 6 Nov 2026 (catalog 0.2.0), the day `cenksimsek1988/cenk-jobs` went public; its folder is `plugins/cenk-jobs`.
 
 ## Every change

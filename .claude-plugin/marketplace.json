@@ -1,7 +1,7 @@
 {
   "name": "cenk",
   "description": "Cenk Simsek's public Claude Code plugins. Every plugin is named cenk-<purpose> and installs on its own, with the shared base cenk-base: take only the one you need.",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "owner": {
     "name": "Cenk Simsek",
     "email": "35446555+cenksimsek1988@users.noreply.github.com",
@@ -12,7 +12,8 @@
       "name": "cenk-base",
       "source": {
         "source": "url",
-        "url": "https://github.com/cenksimsek1988/cenk-base.git"
+        "url": "https://github.com/cenksimsek1988/cenk-base.git",
+        "ref": "stable"
       },
       "description": "The shared base of the cenk plugins, installed with them: one profile with your own facts and settings, in one cenk folder in your Google Drive or on your computer, read and written the same way by every cenk plugin. Holds no personal data itself.",
       "author": { "name": "Cenk Simsek" },

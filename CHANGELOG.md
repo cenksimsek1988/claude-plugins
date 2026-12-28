@@ -2,6 +2,14 @@
 
 All notable changes to the `cenk` catalog. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Every change gets an entry here and a new `version` in `.claude-plugin/marketplace.json`. Plugin versions are not kept here: each plugin has its own in its `plugin.json`.
 
+## [0.4.0] - 2026-12-29
+
+### Changed
+
+- cenk-base comes from its branch `stable` (`ref`), which its workflow moves only when the tests of cenk-jobs and
+  cenk-overtime pass with it: a change there that breaks one of them reaches nobody.
+- README: updating a plugin does not update cenk-base; how to turn on auto-update.
+
 ## [0.3.0] - 2026-11-15
 
 ### Added

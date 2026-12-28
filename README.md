@@ -42,8 +42,9 @@ claude plugin install cenk-jobs@cenk
 
 ## Updates
 
-- In a session: `/plugin marketplace update cenk`, then `/reload-plugins`. In a terminal: `claude plugin update cenk-overtime@cenk`.
-- Or turn on auto-update: `/plugin`, tab Marketplaces, `cenk`, Enable auto-update.
+- Turn on auto-update once: `/plugin`, tab Marketplaces, `cenk`, Enable auto-update. Claude Code keeps it off for every catalog but Anthropic's.
+- By hand, in a session: `/plugin marketplace update cenk`, then `/plugin update` for the plugin and for `cenk-base@cenk`: updating a plugin leaves cenk-base as it is. Then a new session, or `/reload-plugins`.
+- cenk-base comes from its branch `stable`, which moves only when the tests of the plugins built on it pass with it.
 - A new copy arrives only when the plugin's version changes.
 
 ## For developers: the local fallback
